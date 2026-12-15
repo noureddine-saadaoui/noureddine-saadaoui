@@ -2,7 +2,7 @@
 <h1 align="center">Noureddine SAADAOUI</h1>
 
 <h3 align="center">
-Electronic, Computer and Network Systems Engineering Student
+Final-Year Engineering Student | ENSA Oujda
 </h3>
 
 <p align="center">
@@ -23,40 +23,37 @@ Embedded Systems • IoT • Robotics • Software Engineering
 
 I am a final-year engineering student at the National School of Applied Sciences of Oujda (ENSA Oujda), specializing in Electronic, Computer and Network Systems Engineering (GSEIR).
 
-My interests include embedded systems, connected devices, robotics, industrial monitoring and software development.
+My interests focus on embedded software, connected devices, mobile robotics, industrial automation, and software testing and validation.
 
 - Education: ENSA Oujda — Mohammed First University
 - Graduation: 2027
-- Location: Oujda, Morocco
-- Currently seeking a final-year engineering internship (PFE).
-- Interested in developing reliable, connected and intelligent engineering solutions.
+- Location: Morocco
+- Seeking a final-year engineering internship (PFE 2027)
 
 ---
 
 ## Technical Stack
 
-### Programming & Software Development
+### Embedded Systems & Robotics
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![ROS2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+
+Academic practice and ongoing development.
+
+### Software Development
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-### Frameworks & Databases
-
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
 ![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
 
-### IoT & Engineering
-
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![IoT](https://img.shields.io/badge/Internet_of_Things-0078D4?style=flat-square)
-![ROS2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
-
-### Development Tools
+### Engineering & Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -68,38 +65,60 @@ My interests include embedded systems, connected devices, robotics, industrial m
 
 ## Selected Engineering Projects
 
-### IoT Environment Monitoring
+### IoT Monitoring Platform
 
-A connected temperature and humidity monitoring platform integrating sensor data acquisition, REST APIs, MQTT communication, dashboards and incident management.
+An educational IoT platform for temperature and humidity monitoring, featuring:
 
-**Technologies:** Python, Django, MQTT, REST API, SQLite.
+- MQTT data ingestion
+- Authenticated REST APIs
+- Sensor data visualization
+- Incident management
+- Environment-based configuration
+- Automated software validation
 
-**Status:** Prototype undergoing security hardening, documentation and automated validation.
+**Technologies:** Python, Django 5.2 LTS, Django REST Framework, MQTT, SQLite.
 
-### Python Accounting Desktop
+**Validation:** Automated software checks on Python 3.11 and 3.12.
 
-A desktop application prototype for commercial and accounting management, including inventory, sales, purchases, user management and reporting.
+**Status:** Integrated and software-tested prototype. Hardware and production validation are outside the verified scope.
 
-**Technologies:** Python, PyQt5, SQLAlchemy, SQLite.
+### Desktop Accounting Application
 
-**Status:** Prototype under technical improvement.
+An educational desktop application for business and accounting management.
 
-### Robot Sensor Fusion
+- Graphical user interface
+- Relational database management
+- Automated smoke tests
+- Windows executable packaging
 
-Collaborative academic project exploring robotic systems and sensor fusion using ROS 2.
+**Technologies:** Python, PyQt5, SQLAlchemy, SQLite, PyInstaller.
 
-**Focus:** Robotics, sensor integration and ROS 2.
+**Status:** Integrated prototype with automated tests and packaging validation.
+
+The source repositories of these two projects are currently private pending publication review.
 
 ---
 
-## Currently Learning
+## Current Engineering Projects
 
-- Embedded software development
-- Robotics and sensor integration
-- Professional Git and GitHub workflows
-- GitLab and CI/CD
-- Software testing and validation
-- Secure software development
+| Project | Technical Focus | Status |
+|---|---|---|
+| Mobile Robotics | ROS 2, Gazebo, LiDAR, obstacle avoidance | In progress |
+| Robot Sensor Fusion | IMU, odometry, EKF, state estimation | Collaborative academic project |
+| Embedded IoT | ESP32, sensors, firmware, motor control | Academic development |
+
+Project documentation, reproducible demonstrations, and validation results will be added as they become available.
+
+---
+
+## Currently Developing
+
+- Embedded C/C++ and firmware development
+- Microcontroller peripherals and communication protocols
+- ROS 2 and mobile robotics
+- Automated software testing and validation
+- Git, GitHub, GitLab and CI/CD
+- Reliable and secure software engineering
 
 ---
 
@@ -107,20 +126,21 @@ Collaborative academic project exploring robotic systems and sensor fusion using
 
 | Domain | Areas of Interest |
 |---|---|
-| Embedded Systems | Embedded software and connected devices |
-| Internet of Things | Sensor networks, MQTT and monitoring |
-| Robotics | ROS 2 and sensor integration |
-| Software Engineering | Backend development, APIs and databases |
-| Industrial Systems | Supervision, automation and connected systems |
-| Testing & Validation | Automated tests and software reliability |
+| Embedded Systems | Firmware, microcontrollers, embedded software |
+| IoT | Connected devices, sensors, MQTT |
+| Robotics | ROS 2, perception, localization, control |
+| Industrial Systems | Automation, monitoring, connected systems |
+| Testing & Validation | Python automation, integration tests, reliability |
 
 ---
 
 ## Contact
 
-- LinkedIn: [Noureddine SAADAOUI](https://linkedin.com/in/saadaoui-noureddine-a38a44341)
-- GitHub: [noureddine-saadaoui](https://github.com/noureddine-saadaoui)
+- [LinkedIn — Noureddine SAADAOUI](https://linkedin.com/in/saadaoui-noureddine-a38a44341)
+- [GitHub — noureddine-saadaoui](https://github.com/noureddine-saadaoui)
+
+---
 
 <p align="center">
-  <b>Open to final-year engineering internship opportunities — 2027</b>
+  <b>Open to Final-Year Engineering Internship Opportunities — PFE 2027</b>
 </p>
