@@ -28,21 +28,12 @@ Personal project. Temperature and humidity monitoring, from MQTT messages to an 
 - Python, Django, Django REST Framework, SQLite
 - **Status:** software prototype tested with synthetic data; not validated with a real sensor or broker. Private source code
 
-### Hydraulic network supervision interface
-
-Supervision screens for a pilot network with a pump, sensors and three irrigation zones.
-
-- Network diagram, alarms, history and comparison with a hydraulic model
-- 168 automated interface tests
-- Angular, TypeScript; Django backend in progress
-- **Status:** interface working on simulated data, not connected to real equipment. Private source code
-
 ## Technical skills
 
 | Area | Used in the projects above | Coursework and practice |
 |---|---|---|
 | Embedded and electronics | Arduino, C/C++, PWM, serial communication, brushless motor control | ESP32, ESP8266, PIC, I2C, SPI |
-| Software and IoT | Python, Django, MQTT, REST, SQL, Angular, TypeScript | Java |
+| Software and IoT | Python, Django, MQTT, REST, SQL | Java, Angular, TypeScript |
 | Automation and control | | GRAFCET, Ladder, TIA Portal, S7-PLCSIM, MATLAB/Simulink |
 | Mechanical design | SolidWorks | |
 | Robotics | | ROS 2 Humble, Gazebo |
@@ -50,4 +41,4 @@ Supervision screens for a pilot network with a pump, sensors and three irrigatio
 
 ## Contact
 
-The best way to reach me is [LinkedIn](https://www.linkedin.com/in/saadaoui-noureddine-a38a44341/). I can present the private projects during an interview.
+The best way to reach me is [LinkedIn](https://www.linkedin.com/in/saadaoui-noureddine-a38a44341/). I can present the private project during an interview.
