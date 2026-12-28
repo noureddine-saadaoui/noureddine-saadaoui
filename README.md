@@ -1,43 +1,77 @@
-# Noureddine SAADAOUI
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Noureddine SAADAOUI. Embedded systems, IoT and industrial software. Drawing of a PWM signal filtered into a smooth voltage that drives a wheel.">
+</picture>
+</p>
 
-**Final-year GSEIR engineering student | Embedded Systems, IoT & Industrial Software**
+# Seeking a final-year internship (PFE) in 2027
 
-Seeking a final-year engineering internship (PFE) in 2027 · Oujda, Morocco · [LinkedIn](https://www.linkedin.com/in/saadaoui-noureddine-a38a44341/)
+I am a final-year student in Electronic, Computer and Network Systems Engineering (GSEIR) at ENSA Oujda, Morocco, with a bachelor's degree in Physics. I like projects where hardware and software meet: driving a motor, reading sensors, moving data, and checking that the system does what it should.
 
-I study Electronic, Computer and Network Systems Engineering (GSEIR) at ENSA Oujda, Mohammed First University, after a bachelor's degree in Physics. I like projects where hardware and software meet: driving a motor, reading sensors, moving data, and checking that the system does what it should.
+<a href="https://www.linkedin.com/in/saadaoui-noureddine-a38a44341/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="36" alt="LinkedIn profile"></picture></a>
 
 ## Selected projects
 
-### [Mobile robot: damped suspension and brushless drive](https://github.com/chirfiasco2021/Robot-mobile-conception-du-systeme-de-suspension-amortie-et-propulsion-brushless)
+### [Mobile robot with damped suspension and brushless drive](https://github.com/chirfiasco2021/Robot-mobile-conception-du-systeme-de-suspension-amortie-et-propulsion-brushless)
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/robot-control-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/robot-control-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/robot-control-dark.svg">
+  <img src="assets/robot-control-light.svg" width="100%" alt="Control chain of the mobile robot: setpoint, Arduino Uno, RC filter, brushless controller, hub motor.">
+</picture>
+</p>
 
 Two-person academic project with Mohamed Lamine Chirfi ASCOFARE, 2025–2026. Code, CAD files, photos and test videos are public.
 
-- Arduino Uno drives a 350 W brushless controller through PWM and an RC filter
-- Manual control by potentiometer, or speed setpoint over serial with a 30 s timeout stop
-- Suspension parts and assemblies modelled in SolidWorks, with static studies
-- **Status:** bench-tested with the wheel off the ground; bracket strength study to be redone; not yet tested under load
+- An Arduino Uno drives a 350 W brushless controller, from a potentiometer or a speed setpoint sent over serial
+- Suspension parts and assemblies are modelled in SolidWorks
+- **Result:** 8.7 % mean speed error over 10 bench tests, timed by hand with the wheel off the ground
+- **Still to do:** tests under load, and a new strength study of the upper bracket
 
 ### IoT monitoring platform
 
-Personal project. Temperature and humidity monitoring, from MQTT messages to an operator dashboard.
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/iot-history-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/iot-history-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/iot-history-dark.svg">
+  <img src="assets/iot-history-light.svg" width="100%" alt="IoT platform, temperature history over 24 hours with synthetic data.">
+</picture>
+</p>
 
-![Temperature history screen with synthetic data](assets/iot-temperature-history.png)
+Personal project. It takes temperature and humidity from MQTT messages to a web dashboard, and opens an incident when a limit is crossed. *Synthetic data shown.*
 
-- MQTT subscriber, REST API with one token per gateway, incident tracking with three operator levels
-- 20 automated tests on Python 3.11 and 3.12, run by GitHub Actions
+- MQTT subscriber, REST API with one token per gateway, three operator levels
 - Python, Django, Django REST Framework, SQLite
-- **Status:** software prototype tested with synthetic data; not validated with a real sensor or broker. Private source code
+- **Result:** 20 automated tests pass on Python 3.11 and 3.12 with GitHub Actions
+- **Still to do:** validation with a real sensor and broker. The source code is private for now
 
 ## Technical skills
 
-| Area | Used in the projects above | Coursework and practice |
-|---|---|---|
-| Embedded and electronics | Arduino, C/C++, PWM, serial communication, brushless motor control | ESP32, ESP8266, PIC, I2C, SPI |
-| Software and IoT | Python, Django, MQTT, REST, SQL | Java, Angular, TypeScript |
-| Automation and control | | GRAFCET, Ladder, TIA Portal, S7-PLCSIM, MATLAB/Simulink |
-| Mechanical design | SolidWorks | |
-| Robotics | | ROS 2 Humble, Gazebo |
-| Tools | Git, GitHub Actions, automated tests | GitLab, Linux |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-arduino-dark.svg"><img src="assets/tech-arduino-light.svg" height="28" alt="Arduino"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-c-cpp-dark.svg"><img src="assets/tech-c-cpp-light.svg" height="28" alt="C and C++"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-python-dark.svg"><img src="assets/tech-python-light.svg" height="28" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-django-dark.svg"><img src="assets/tech-django-light.svg" height="28" alt="Django"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-mqtt-dark.svg"><img src="assets/tech-mqtt-light.svg" height="28" alt="MQTT"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-sql-dark.svg"><img src="assets/tech-sql-light.svg" height="28" alt="SQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-solidworks-dark.svg"><img src="assets/tech-solidworks-light.svg" height="28" alt="SolidWorks"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-github-actions-dark.svg"><img src="assets/tech-github-actions-light.svg" height="28" alt="GitHub Actions"></picture>
+
+**Bold** means used in the projects above. The rest comes from coursework and practice.
+
+| Field | Tools and methods |
+|---|---|
+| Embedded systems and firmware | **Arduino, C/C++, PWM, ADC, serial link**, ESP32, ESP8266, PIC, I2C, SPI |
+| IoT and IIoT | **MQTT, REST API, sensor data, alerts** |
+| Robotics and ROS 2 | **Brushless drive, SolidWorks**, ROS 2 Humble, Gazebo |
+| Industrial automation | GRAFCET, Ladder, TIA Portal, S7-PLCSIM |
+| Electronics and control systems | **RC filter, motor controller wiring, oscilloscope**, MATLAB/Simulink |
+| Software engineering | **Python, Django, SQL, automated tests, Git, GitHub Actions**, Java, Angular, TypeScript, Linux |
 
 ## Contact
 
